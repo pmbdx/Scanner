@@ -1,0 +1,38 @@
+# depslib dependency file v1.0
+1739240411 source:d:\users\do006376\cpl\250210_compiler\compiler\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1739240603 source:d:\users\do006376\cpl\250210_compiler\compiler\scanner.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739324258 source:d:\users\al220437\downloads\250210_compiler\compiler\scanner.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739323372 source:d:\users\al220437\downloads\250210_compiler\compiler\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1739323372 source:d:\users\al220437\downloads\250210_compiler\compiler\parser_rdcp.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739654193 source:c:\users\dem29\downloads\workingcompiler\compiler\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1739654193 source:c:\users\dem29\downloads\workingcompiler\compiler\parser_rdcp.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739654193 source:c:\users\dem29\downloads\workingcompiler\compiler\scanner.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

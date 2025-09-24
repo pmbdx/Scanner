@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1739767810 source:c:\users\dem29\onedrive\escritorio\practice1_compilers_alexp\workingcompiler\compiler\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1739654193 source:c:\users\dem29\onedrive\escritorio\practice1_compilers_alexp\workingcompiler\compiler\parser_rdcp.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739804249 source:c:\users\dem29\onedrive\escritorio\practice1_compilers_alexp\workingcompiler\compiler\scanner.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739767810 source:c:\users\dem29\onedrive\escritorio\pura ingeniería\6_sexto semestre\compiladores\practices\practice1_compilers_alexp\workingcompiler\compiler\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1739654193 source:c:\users\dem29\onedrive\escritorio\pura ingeniería\6_sexto semestre\compiladores\practices\practice1_compilers_alexp\workingcompiler\compiler\parser_rdcp.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1739804390 source:c:\users\dem29\onedrive\escritorio\pura ingeniería\6_sexto semestre\compiladores\practices\practice1_compilers_alexp\workingcompiler\compiler\scanner.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
